@@ -1,0 +1,18 @@
+# Règles FBP paramétrables — modifiables sans toucher au code.
+# (pondérations, coefficients d'équité, seuils d'anomalie, période)
+
+monnaie: MRU
+
+ponderations:
+  qualite: 0.25            # poids du bonus qualité dans le paiement
+
+coefficients_equite:       # majoration appliquée selon la zone (équité)
+  urbain: 1.00
+  rural: 1.15
+  enclave: 1.30
+
+seuils_anomalie:
+  sur_declaration: 0.15    # alerte si (déclaré - vérifié)/déclaré > 15 %
+  zscore: 2.5              # alerte si pic statistique vs historique
+  deviation_min: 0.30      # ET écart relatif > 30 % (évite le bruit sur petits effectifs)
+  sur_performance: 1.50    # alerte si réalisé/cible > 150 %

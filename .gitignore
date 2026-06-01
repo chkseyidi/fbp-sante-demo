@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Base de données locale
+*.db
+fbp.db
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
